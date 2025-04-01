@@ -1,6 +1,6 @@
 
 ## 1. Naslovna stranica
-- **Naslov igre: Airship Assault**
+- **Naslov igre: Zepelino shoterino**
 - **Datum:4.3.2025**
 - **Inačica:**
 - **Članovi tima:** 
