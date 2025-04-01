@@ -1,9 +1,15 @@
 
 ## 1. Naslovna stranica
-- **Naslov igre**
-- **Datum**
-- **Inačica**
-- **Članovi tima**
+- **Naslov igre: Airship Assault**
+- **Datum:4.3.2025**
+- **Inačica:**
+- **Članovi tima:** 
+  - Juraj Vito Kuhtić
+  - Marko Bosanac
+  - Adrian Stojić
+  - Matteo Lež 
+  - Dino Zerec 
+  - David Sedlan
 
 ## Sadržaj
 - [1. Sažetak](#3-sažetak)
@@ -17,9 +23,15 @@
 - [9. Dodaci](#11-dodaci)
 
 ## 3. Sažetak
-- **Koncept igre**: Visokorazinski pregled igre.  
-- **Jedinstvenost**: Što vašu igru čini istaknutom?  
-- **Ciljna publika**: Za koga je ova igra?
+- **Koncept igre**: Airship Assault je 2D Shoot 'em up igra s prikazom borbe zračnih brodova, korištenjem Mode7 tehnike za stvaranje dojma 3D prostora.  
+- **Jedinstvenost**:
+  - Mode7 prikaz, inspiriran SNES konzolom
+  - Steampunk atmosfera
+
+- **Ciljna publika**
+  - Ljubitelji retro igara i steampunk astetike
+  - Igrači koji vole Shoot 'em up žanr
+  - Casual igrači koji žele brzu i nostalgičnu akciju
 
 ## 4. Igranje
 - **Osnovne mehanike igre**: Opis ključnih mehanizama.  
