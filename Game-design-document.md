@@ -4,8 +4,18 @@
 - **Inačica**  
 - **Članovi tima**
 
-## 2. Sadržaj
-*(Automatski generiran i ažuriran.)*
+## Sadržaj
+- [1. Naslovna stranica](#1-naslovna-stranica)
+- [2. Sadržaj](#2-sadržaj)
+- [3. Sažetak](#3-sažetak)
+- [4. Igranje](#4-igranje)
+- [5. Priča i okružje](#5-priča-i-okružje)
+- [6. Vizuali](#6-vizuali)
+- [7. Zvuk i glazba](#7-zvuk-i-glazba)
+- [8. Tehnički opis](#8-tehnički-opis)
+- [9. Plan razvoja](#9-plan-razvoja)
+- [10. Marketing i monetizacija](#10-marketing-i-monetizacija)
+- [11. Dodaci](#11-dodaci)
 
 ## 3. Sažetak
 - **Koncept igre**: Visokorazinski pregled igre.  
