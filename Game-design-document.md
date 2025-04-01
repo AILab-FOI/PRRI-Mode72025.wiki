@@ -35,14 +35,45 @@
 
 ## 4. Igranje
 - **Osnovne mehanike igre**: Opis ključnih mehanizama.  
-- **Progresija igre**: Kako se napreduje kroz igru (nivoi, priča...).  
-- **Izazovi i nagrade**: Vrste izazova i nagrada.  
-- **UI/UX**: Sučelje i korisničko iskustvo.
+  - Player upravlja zračnim brodom koristeći tipkovnicu.
+  - Cilj igre je preživjeti što duže i eliminirati neprijateljske zračne brodove.
+  - Igra je tipa endless - nema levele, već se težina progresivno povećava.
+  - Player ima pristup 3 različita oružja s različitim stilovima pucanja.
+  - Pojavljuju se power-upovi koji povećavaju snagu oružja, brzinu pucanja.
+  - Zdravlje se može obnoviti prikupljanjem healthpackova koji se nasumično stvaraju .
+
+
+- **Progresija igre**: 
+  - Igra se igra na vrijeme, što je dulje player živ to je veći izazov.
+  - Svakih nekoliko minuta povećava se HP neprijatelja.
+  - Player prikuplja bodove na temelju uništenih neprijatelja i vremena preživljavanja.
+  - Ne postoji završetak - cilj je pstići što veći rezultat i preživjeti što dulje.
+  
+- **Izazovi i nagrade**: Vrste izazova i nagrada. 
+  - Stalan napad neprijatelja
+  - Rastuća težina s vremenom
+
+- **Nagrade**:
+  - Power-upovi (jačanje oružja, dodatna brzina, kratoktrajni štitovi)
+  - Različita oružja (pištolj, automatska puška, snajper)
+ 
+- **UI/UX**:
+  - Vrijeme preživljavanja
+  - Trenutni rezultat
+  - HP playera
+  - Aktivno oružje/power up
+  - Timer za power up
 
 ## 5. Priča i okružje
-- **Narativ**: Kratki pregled priče.  
-- **Postavke svijeta**: Opis svijeta igre.  
-- **Likovi**: Glavni likovi i njihove uloge.
+- **Narativ**: U steampunk budućnosti, nebo je postalo bojno polje. Korumpirane frakcije upravljaju ogromnim zračnim flotama i bore se za dominaciju nad zračnim koridorima. Ti si posljednji nezavisni pilot — otpadnik — koji odbija pokleknuti. Jedina tvoja misija: preživjeti što dulje i uništiti što više neprijatelja.
+
+- **Postavke svijeta**: 
+  - Igra se odvija u neprekidnom zračnom prostoru
+  - Parallax scrolling stvara osjećaj visine i dubine, dok se oblaci i zračni baloni neprestano miču u pozadini.
+
+- **Likovi**: 
+  - Player - Pilot, bivši član zračne vojske
+  - Neprijateljski zeppelini - razne klase
 
 ## 6. Vizuali
 - **Vizualni stil**: Umjetnička inspiracija.  
