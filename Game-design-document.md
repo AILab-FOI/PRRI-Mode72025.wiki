@@ -1,7 +1,8 @@
+
 ## 1. Naslovna stranica
-- **Naslov igre**  
-- **Datum**  
-- **Inačica**  
+- **Naslov igre**
+- **Datum**
+- **Inačica**
 - **Članovi tima**
 
 ## Sadržaj
@@ -25,3 +26,37 @@
 - **Progresija igre**: Kako se napreduje kroz igru (nivoi, priča...).  
 - **Izazovi i nagrade**: Vrste izazova i nagrada.  
 - **UI/UX**: Sučelje i korisničko iskustvo.
+
+## 5. Priča i okružje
+- **Narativ**: Kratki pregled priče.  
+- **Postavke svijeta**: Opis svijeta igre.  
+- **Likovi**: Glavni likovi i njihove uloge.
+
+## 6. Vizuali
+- **Vizualni stil**: Umjetnička inspiracija.  
+- **Dizajn likova**: Koncepti i opisi.  
+- **Dizajni okružja**: Koncepti i opisi okružja.
+
+## 7. Zvuk i glazba
+- **Zvučni efekti**: Vrste i primjene.  
+- **Glazba**: Stil i glavne teme.
+
+## 8. Tehnički opis
+- **Stroj igre**: Engine koji se koristi.  
+- **Platforme**: Gdje će igra biti objavljena.  
+- **Sustavski zahtjevi**: Hardver, softver, mreža.
+
+## 9. Plan razvoja
+- **Ključne točke**: Milestones i datumi.  
+- **Pregled proračuna**: Troškovi softvera, hardvera i rada.  
+- **Analiza rizika**: Potencijalni problemi i rješenja.
+
+## 10. Marketing i monetizacija
+- **Marketinška strategija**: Promocija igre.  
+- **Strategija monetizacije**: Prihod (kupnje, oglasi...).
+
+## 11. Dodaci
+- **Reference**: Inspiracije za igru.  
+- **Izvori i licence**: Korišteni materijali i licence.  
+- **Rječnik**: Definicije pojmova.  
+- **Dnevnik promjena**: Povijest promjena dokumenta.
