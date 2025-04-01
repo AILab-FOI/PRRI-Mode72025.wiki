@@ -49,13 +49,13 @@
   - Player prikuplja bodove na temelju uništenih neprijatelja i vremena preživljavanja.
   - Ne postoji završetak - cilj je pstići što veći rezultat i preživjeti što dulje.
   
-- **Izazovi i nagrade**: Vrste izazova i nagrada. 
+- **Izazovi i nagrade**: 
   - Stalan napad neprijatelja
   - Rastuća težina s vremenom
 
 - **Nagrade**:
   - Power-upovi (jačanje oružja, dodatna brzina, kratoktrajni štitovi)
-  - Različita oružja (pištolj, automatska puška, snajper)
+  - Različita oružja (machine gun, shotgun, rocket launcher)
  
 - **UI/UX**:
   - Vrijeme preživljavanja
@@ -65,7 +65,7 @@
   - Timer za power up
 
 ## 5. Priča i okružje
-- **Narativ**: U steampunk budućnosti, nebo je postalo bojno polje. Korumpirane frakcije upravljaju ogromnim zračnim flotama i bore se za dominaciju nad zračnim koridorima. Ti si posljednji nezavisni pilot — otpadnik — koji odbija pokleknuti. Jedina tvoja misija: preživjeti što dulje i uništiti što više neprijatelja.
+- **Narativ**: U steampunk budućnosti, nebo je postalo bojno polje. Korumpirane nacije upravljaju ogromnim zračnim flotama i bore se za dominaciju nad zračnim koridorima. Ti si posljednji nezavisni pilot — heroj nebesa — koji odbija pokleknuti. Jedina tvoja misija: preživjeti što dulje i uništiti što više neprijatelja.
 
 - **Postavke svijeta**: 
   - Igra se odvija u neprekidnom zračnom prostoru
