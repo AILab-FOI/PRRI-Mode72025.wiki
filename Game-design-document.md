@@ -1,6 +1,6 @@
 
 ## 1. Naslovna stranica
-- **Naslov igre: Zepelino shoterino**
+- **Naslov igre: Zeppelino shoterino**
 - **Datum:4.3.2025**
 - **Inačica:**
 - **Članovi tima:** 
@@ -23,7 +23,7 @@
 - [9. Dodaci](#11-dodaci)
 
 ## 3. Sažetak
-- **Koncept igre**: Airship Assault je 2D Shoot 'em up igra s prikazom borbe zračnih brodova, korištenjem Mode7 tehnike za stvaranje dojma 3D prostora.  
+- **Koncept igre**: Zeppelino shoterin je 2D Shoot 'em up igra s prikazom borbe zračnih brodova, korištenjem Mode7 tehnike za stvaranje dojma 3D prostora.  
 - **Jedinstvenost**:
   - Mode7 prikaz, inspiriran SNES konzolom
   - Steampunk atmosfera
@@ -37,17 +37,17 @@
 - **Osnovne mehanike igre**: Opis ključnih mehanizama.  
   - Player upravlja zračnim brodom koristeći tipkovnicu.
   - Cilj igre je preživjeti što duže i eliminirati neprijateljske zračne brodove.
-  - Igra je tipa endless - nema levele, već se težina progresivno povećava.
+  - Igra se igra na wave-ove - nema levele, već se težina progresivno povećava.
   - Player ima pristup 3 različita oružja s različitim stilovima pucanja.
   - Pojavljuju se power-upovi koji povećavaju snagu oružja, brzinu pucanja.
   - Zdravlje se može obnoviti prikupljanjem healthpackova koji se nasumično stvaraju .
 
 
 - **Progresija igre**: 
-  - Igra se igra na vrijeme, što je dulje player živ to je veći izazov.
-  - Svakih nekoliko minuta povećava se HP neprijatelja.
+  - Igra se igra na wave-ove, što je dulje player živ to je veći izazov.
+  - Svakih wave povećava se HP neprijatelja.
   - Player prikuplja bodove na temelju uništenih neprijatelja i vremena preživljavanja.
-  - Ne postoji završetak - cilj je pstići što veći rezultat i preživjeti što dulje.
+  - Cilj je pstići što veći rezultat i preživjeti što dulje.
   
 - **Izazovi i nagrade**: 
   - Stalan napad neprijatelja
