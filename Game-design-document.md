@@ -1,7 +1,7 @@
 
 ## 1. Naslovna stranica
 - **Naslov igre: Zeppelino shoterino**
-- **Datum:4.3.2025**
+- **Datum: 4.3.2025**
 - **Inačica:**
 - **Članovi tima:** 
   - Juraj Vito Kuhtić
@@ -23,7 +23,7 @@
 - [9. Dodaci](#11-dodaci)
 
 ## 3. Sažetak
-- **Koncept igre**: Zeppelino shoterin je 2D Shoot 'em up igra s prikazom borbe zračnih brodova, korištenjem Mode7 tehnike za stvaranje dojma 3D prostora.  
+- **Koncept igre**: Zeppelino shoterino je 2D Shoot 'em up igra s prikazom borbe zračnih brodova, korištenjem Mode7 tehnike za stvaranje dojma 3D prostora.  
 - **Jedinstvenost**:
   - Mode7 prikaz, inspiriran SNES konzolom
   - Steampunk atmosfera
