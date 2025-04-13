@@ -76,13 +76,24 @@
   - Neprijateljski zeppelini - razne klase
 
 ## 6. Vizuali
-- **Vizualni stil**: Umjetnička inspiracija.  
-- **Dizajn likova**: Koncepti i opisi.  
-- **Dizajni okružja**: Koncepti i opisi okružja.
+
+- **Vizualni stil**: Igra koristi steampunk estetiku, inspiriranu industrijskom revolucijom i mehaničkim dizajnom 19. stoljeća. Dominiraju tonovi bronce, bakra i metala, uz efekte pare, dima.
+ 
+- **Dizajn likova**: 
+  - Neprijatelji: Zeppelini  različitih veličina i boja. Svaki tip ima jedinstvenu siluetu i boju, uz vizualne naznake jačine (npr. više cijevi = više oružja).
+- **Dizajni okružja**: Pozadina uključuje plutajuće tvorničke komplekse, srušene zračne brodove, svjetlosne tornjeve
 
 ## 7. Zvuk i glazba
-- **Zvučni efekti**: Vrste i primjene.  
-- **Glazba**: Stil i glavne teme.
+- **Zvučni efekti**:
+  - Pucanje: Različite vrste oružja koriste karakteristične chiptune zvukove — od brzih “blip” i “pew” efekata za osnovna oružja, do dubokih i pulsirajućih valova za jače projektile.
+  - Eksplozije: Kratki, distorzirani zvukovi sa “raspadanjem” u višim frekvencijama, stvaraju dojam digitalne eksplozije.
+  - Neprijatelji: motori koji bruje, sirene, zvukovi pogotka ili pada
+  - Okolina: zviždanje vjetra, pare pod pritiskom, metalno zveckanje prilikom kolizija.
+
+- **Glazba**:
+  - Glazbena podloga je chiptune/8-bit žanra, inspirirana starim SNES i NES igrama.
+  - Sastoji se od dinamičnih i energičnih tema
+  - Glazba stvara kontrast iako je svijet igre vizualno steampunk, glazba unosi nostalgični digitalni ton, čime se ističe jedinstveni spoj stila.
 
 ## 8. Tehnički opis
 - **Stroj igre**: Engine koji se koristi.  
