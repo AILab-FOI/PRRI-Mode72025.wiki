@@ -96,9 +96,31 @@
   - Glazba stvara kontrast iako je svijet igre vizualno steampunk, glazba unosi nostalgični digitalni ton, čime se ističe jedinstveni spoj stila.
 
 ## 8. Tehnički opis
-- **Stroj igre**: Engine koji se koristi.  
-- **Platforme**: Gdje će igra biti objavljena.  
-- **Sustavski zahtjevi**: Hardver, softver, mreža.
+- **Stroj igre**: 
+  - Igra je izrađena u programskom jeziku Python, koristeći biblioteku PyGame za implementaciju 2D grafike, upravljanje događajima i prikaz animacija.
+  - Korišten je vlastiti sustav prikaza Mode7, koji koristi transformaciju spriteova kako bi se simulirala 3D perspektiva unutar 2D prostora. Za zvukove i glazbu koristi se ugrađeni PyGameov audio modul s podrškom za .mp3 i .wav datoteke.
+- **Platforme**: 
+  - Primarna platforma je Windows, no igra se može pokrenuti i na ostalim operacijskim sustavima
+  - Igra se pokreće kao desktop aplikacija i ne zahtijeva instalaciju (pokretanje putem .py skripte ili kompajlirani .exe pomoću PyInstaller-a).
+
+- **Sustavski zahtjevi:**
+
+  - **Minimalni:**
+    - OS: Windows 7 / Linux / macOS
+    - CPU: Dual-core 1.6 GHz
+    - RAM: 2 GB
+    - GPU: Integrirana grafika (OpenGL 2.0+)
+    - Python: 3.10+
+    - Ostalo: PyGame 2.5.0, stereo audio podrška
+
+  - **Preporučeni:**
+    - OS: Windows 10 / Linux / macOS Ventura
+    - CPU: Quad-core 2.5 GHz
+    - RAM: 4 GB ili više
+    - GPU: Nvidia GTX 750/Amd Radeon R7 250
+    - Python: 3.11 u virtualnom okruženju
+    - Ostalo: `pip install -r requirements.txt`
+
 
 ## 9. Plan razvoja
 - **Ključne točke**: Milestones i datumi.  
