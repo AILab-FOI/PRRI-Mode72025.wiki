@@ -121,18 +121,6 @@
     - Python: 3.11 u virtualnom okruženju
     - Ostalo: `pip install -r requirements.txt`
 
+## 9. Marketing i monetizacija
+- **Strategija monetizacije**: Igra će biti u potpunosti free to play.
 
-## 9. Plan razvoja
-- **Ključne točke**: Milestones i datumi.  
-- **Pregled proračuna**: Troškovi softvera, hardvera i rada.  
-- **Analiza rizika**: Potencijalni problemi i rješenja.
-
-## 10. Marketing i monetizacija
-- **Marketinška strategija**: Promocija igre.  
-- **Strategija monetizacije**: Prihod (kupnje, oglasi...).
-
-## 11. Dodaci
-- **Reference**: Inspiracije za igru.  
-- **Izvori i licence**: Korišteni materijali i licence.  
-- **Rječnik**: Definicije pojmova.  
-- **Dnevnik promjena**: Povijest promjena dokumenta.
